@@ -1,0 +1,51 @@
+<aside class="sidebar">
+
+    <div class="sidebar-brand">
+
+        <div class="brand-icon">
+            <span class="material-symbols-outlined">
+                account_balance_wallet
+            </span>
+        </div>
+
+        <div class="brand-text">
+            <h1>FinTrack</h1>
+            <p>Personal Finance</p>
+        </div>
+
+    </div>
+
+    <nav class="sidebar-nav">
+
+        <p class="menu-title">MENÚ PRINCIPAL</p>
+
+        @for (item of menuItems; track item.route) {
+
+        <a class="nav-item" [routerLink]="item.route" routerLinkActive="active">
+            <span class="material-symbols-outlined">
+                {{ item.icon }}
+            </span>
+
+            <span>{{ item.label }}</span>
+
+        </a>
+
+        }
+
+    </nav>
+
+    <div class="sidebar-footer">
+
+        <a class="nav-item" routerLink="/settings" routerLinkActive="active">
+            <span class="material-symbols-outlined">
+                settings
+            </span>
+
+            <span>Configuración</span>
+        </a>
+
+        <p class="version">FinTrack · v1.0.0</p>
+
+    </div>
+
+</aside>
